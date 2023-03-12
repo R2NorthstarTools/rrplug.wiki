@@ -7,4 +7,5 @@ I assume that you
 2. know some stuff about the source engine and titanfall's fork
 
 
+cool things made with rrplug : [list of things](https://github.com/catornot/rrplug/network/dependents)
  

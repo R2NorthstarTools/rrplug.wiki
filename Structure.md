@@ -1,5 +1,3 @@
-# Structure
-
 the plugin system will look for a exported function to pass stuff to
 
 this exported function and others are created by the `entry` macro

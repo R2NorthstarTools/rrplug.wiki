@@ -1,5 +1,3 @@
-# Convars
-
 concommands are console commands. yes.
 
 registering a concommand

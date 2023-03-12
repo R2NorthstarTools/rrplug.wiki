@@ -1,5 +1,3 @@
-# Convars
-
 **convars** are simple. You register them then you can read or edit its data; either in the plugin or from scripts.
 
 they can either be a

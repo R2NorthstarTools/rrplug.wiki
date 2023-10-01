@@ -6,19 +6,20 @@ it takes your plugin struct and calls specific function for each event
 
 `Plugin` struct definition
 ```rust
-pub trait Plugin: Any + Debug + Sync {
-    fn new() -> Self;
+pub trait Plugin: Any + Sync {
 
-    fn initialize(&mut self, plugin_data: &PluginData);
+    fn new(plugin_data: &PluginData) -> Self;
 
     fn main(&self);
 
-    fn on_engine_load(&self, _engine: EngineLoadType) {}
+    fn on_dll_load(&self, engine_data: Option<&EngineData>, dll_ptr: &DLLPointer) {}
 
-    fn on_sqvm_created(&self, _sqvm_handle: &CSquirrelVMHandle) {}
-    
-    fn on_sqvm_destroyed(&self, _context: ScriptVmType) {}
+    fn on_sqvm_created(&self, sqvm_handle: &CSquirrelVMHandle) {}
 
-    fn on_presence_updated(&self, _presence: &GamePresence) {}
+    fn on_sqvm_destroyed(&self, context: ScriptVmType) {}
+
+    fn runframe(&self) {}
 }
 ```
+
+basic types and functions are provided by `rrplug::prelude`

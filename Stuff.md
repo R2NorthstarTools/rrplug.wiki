@@ -1,4 +1,4 @@
-# Some interstring ressources for plugins
+# Some interesting resources for plugins
 
 if you need examples you could look at [what other people made](https://github.com/catornot/rrplug/network/dependents)
 

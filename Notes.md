@@ -16,3 +16,5 @@ Plugins v3 has been done for a long time now but it's just stuck in review hell 
 
 Currently there is a proposal for better plugins system which would require a rewrite of rrplug's "backend" but the api shouldn't change too much since I quite like how it is rn.
 
+The proposal has now a pr and looks like it would be merged :)
+
